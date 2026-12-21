@@ -1,10 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 
-body {background:#0B1A5C;color: #2F5BFF}
+body {font-family: 'Poppins', sans-serif;background: #002B8F;}
 
-h1 {color:  #D4F53C}
+h1 {color: #FF5A00;  }
 
-fieldset {background:  #0B0F14;}
+fieldset {background: #0D47C9;   border-color: #2563EB;}
 
-legend {color: #D4F53C;}
+legend {background: #FF5A00;color: #F4F4F4;}
 
-button {background:  #0B0F14;color:  #0B0F14;}
+input, select {font-family: 'Poppins', sans-serif;background: #F4F4F4;color: #1E1E1E;}
